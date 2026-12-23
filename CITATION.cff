@@ -3,6 +3,7 @@ message: "If you use this repository, please cite the archived release and the a
 title: "Cocktail Model: an online platform for database expansion and model application"
 version: "v1.0.1"
 date-released: 2026-12-23
+doi: 10.5281/zenodo.25561633
 type: software
 repository-code: "https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application"
 url: "https://huggingface.co/spaces/SXHIR/liquid-analyzer"
@@ -23,6 +24,7 @@ preferred-citation:
   title: "Cocktail Model: an online platform for database expansion and model application"
   version: "v1.0.1"
   date-released: 2026-12-23
+  doi: 10.5281/zenodo.25561633
   repository-code: "https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application"
   url: "https://huggingface.co/spaces/SXHIR/liquid-analyzer"
   authors:

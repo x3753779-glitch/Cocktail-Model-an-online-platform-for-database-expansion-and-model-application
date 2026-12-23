@@ -7,7 +7,7 @@ The Hugging Face online site, GitHub repository, source code, trained models, da
 ## Recommended software citation
 
 ```text
-Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.1) [Software]. GitHub. https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1
+Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25561633
 ```
 
 ## Release history
