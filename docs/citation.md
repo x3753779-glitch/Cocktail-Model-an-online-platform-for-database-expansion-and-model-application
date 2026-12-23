@@ -7,18 +7,12 @@ The Hugging Face online site, GitHub repository, source code, trained models, da
 ## Recommended software citation
 
 ```text
-Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.21470719
+Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.1) [Software]. GitHub. https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1
 ```
 
-## Zenodo archival
+## Release history
 
-The GitHub Release `v1.0.0` has been archived with Zenodo. The version DOI is:
-
-```text
-10.5281/zenodo.21470719
-```
-
-The Zenodo Creator should be Xiaohe Shang only.
+[Version v1.0.1](https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1) corrects the GID10 composition labels and documents the serum sample order. See the [release notes](../RELEASE_NOTES_v1.0.1.md) for the exact changes. The original v1.0.0 archive remains available at https://doi.org/10.5281/zenodo.21470719.
 
 ## Manuscript citation
 

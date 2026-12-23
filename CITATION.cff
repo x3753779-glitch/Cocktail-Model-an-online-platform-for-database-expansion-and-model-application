@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the archived release and the associated manuscript."
 title: "Cocktail Model: an online platform for database expansion and model application"
-version: "v1.0.0"
-date-released: 2026-07-21
-doi: 10.5281/zenodo.21470719
+version: "v1.0.1"
+date-released: 2026-12-23
 type: software
 repository-code: "https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application"
 url: "https://huggingface.co/spaces/SXHIR/liquid-analyzer"
@@ -22,9 +21,8 @@ keywords:
 preferred-citation:
   type: software
   title: "Cocktail Model: an online platform for database expansion and model application"
-  version: "v1.0.0"
-  date-released: 2026-07-21
-  doi: 10.5281/zenodo.21470719
+  version: "v1.0.1"
+  date-released: 2026-12-23
   repository-code: "https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application"
   url: "https://huggingface.co/spaces/SXHIR/liquid-analyzer"
   authors:

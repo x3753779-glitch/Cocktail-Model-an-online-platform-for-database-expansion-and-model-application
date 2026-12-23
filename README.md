@@ -121,17 +121,9 @@ https://huggingface.co/spaces/SXHIR/liquid-analyzer
 
 The online interface demonstrates the liquid-analysis workflow corresponding to this public release.
 
-## Manuscript Version Information
+## Release history
 
-The planned first formal GitHub Release is:
-
-```text
-v1.0.0 – Initial public release
-```
-
-This version identifies the source code, data-processing workflow, trained models, example data, supplementary videos, and online interface associated with the manuscript-related release package. The software release author is Xiaohe Shang. The archived Zenodo DOI for this version is:
-
-https://doi.org/10.5281/zenodo.21470719
+[Version v1.0.1](https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1) corrects the GID10 composition labels and documents the serum sample order. See the [release notes](RELEASE_NOTES_v1.0.1.md) for the exact changes. The original v1.0.0 archive remains available at https://doi.org/10.5281/zenodo.21470719.
 
 ## Citation
 
@@ -142,7 +134,7 @@ Before publication, cite the software release using the metadata in `CITATION.cf
 Suggested citation:
 
 ```text
-Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.21470719
+Shang, X. (2026). Cocktail Model: an online platform for database expansion and model application (v1.0.1) [Software]. GitHub. https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1
 ```
 
 ## License

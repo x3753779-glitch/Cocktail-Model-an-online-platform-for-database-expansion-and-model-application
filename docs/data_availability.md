@@ -21,4 +21,4 @@ Supplementary videos:
 2. `videos/cocktail-model_application.mp4`: cocktail-model application workflow.
 3. `videos/online_liquid-analysis_interface_workflow.mp4`: online liquid-analysis interface workflow.
 
-For manuscript citation, the GitHub Release `v1.0.0` should be archived through Zenodo, and the resulting Zenodo DOI should be cited as the software/data release DOI. The Zenodo Creator for this software/data release should be Xiaohe Shang only.
+[Version v1.0.1](https://github.com/x3753779-glitch/Cocktail-Model-an-online-platform-for-database-expansion-and-model-application/releases/tag/v1.0.1) corrects the GID10 composition labels and documents the serum sample order. See the [release notes](../RELEASE_NOTES_v1.0.1.md) for the exact changes. The original v1.0.0 archive remains available at https://doi.org/10.5281/zenodo.21470719.
